@@ -1,0 +1,14 @@
+{% assign chart = include.chart %}
+{% assign largest = chart.rows | map: 'value' | sort | last %}
+<figure class="course-chart">
+  <figcaption>{{ chart.caption }}</figcaption>
+  {% for row in chart.rows %}
+    <div class="course-measure">
+      <span>{{ row.label }}</span>
+      <span class="course-track" aria-hidden="true">
+        <span style="width: {{ row.value | times: 100.0 | divided_by: largest | round: 2 }}%"></span>
+      </span>
+      <span>{{ row.value }}</span>
+    </div>
+  {% endfor %}
+</figure>

@@ -1,0 +1,27 @@
+---
+layout: default
+---
+<article class="course-study">
+  <a href="{{ '/projects/' | relative_url }}#course-projects">&larr; Course projects</a>
+  <header>
+    <p class="course-code">{{ page.course }} · {{ page.course_title }}</p>
+    <h1>{{ page.title }}</h1>
+    <p>UW–Madison · Fall 2026 · Team of {{ page.team_size }}</p>
+  </header>
+  <div class="course-columns">
+    <div>{{ content }}</div>
+    <aside aria-label="Benchmark results">
+      {% include course-chart.liquid chart=page.chart %}
+      <p>{{ page.chart.context }}</p>
+      {% if page.resources %}
+        <ul class="list-unstyled mb-0">
+          {% for resource in page.resources %}
+            <li>
+              <a href="{{ resource.url }}">{{ resource.label }} ↗</a>
+            </li>
+          {% endfor %}
+        </ul>
+      {% endif %}
+    </aside>
+  </div>
+</article>

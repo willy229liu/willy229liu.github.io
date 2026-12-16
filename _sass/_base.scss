@@ -712,6 +712,158 @@ footer.sticky-bottom {
   }
 }
 
+// Graduate coursework
+
+.course-heading {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.5rem 1rem;
+  margin-bottom: 1rem;
+
+  h2 {
+    margin: 0;
+    font-size: 1.6rem;
+  }
+
+  a {
+    font-size: 0.95rem;
+  }
+}
+
+.course-grid,
+.course-columns {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.course-card,
+.course-study aside {
+  border: 1px solid var(--global-divider-color);
+  border-radius: 0.45rem;
+  padding: 1.35rem;
+  background: var(--global-card-bg-color);
+}
+
+.course-card {
+  display: flex;
+  flex-direction: column;
+
+  h3 {
+    margin: 0.65rem 0;
+    font-size: 1.4rem;
+    font-weight: 500;
+  }
+
+  &:hover,
+  &:focus-visible {
+    border-color: var(--global-theme-color);
+
+    .course-link {
+      text-decoration: underline;
+    }
+  }
+
+  .course-chart {
+    margin-top: auto;
+    padding-top: 1rem;
+    border-top: 1px solid var(--global-divider-color);
+    margin-bottom: 1.25rem;
+  }
+}
+
+.course-link,
+.course-code {
+  color: var(--global-theme-color);
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+.course-chart {
+  font-variant-numeric: tabular-nums;
+  font-size: 0.875rem;
+
+  figcaption {
+    font-weight: 500;
+    margin-bottom: 0.65rem;
+    color: var(--global-text-color);
+  }
+}
+
+.course-measure {
+  display: grid;
+  grid-template-columns: 9em 1fr 3em;
+  align-items: center;
+  gap: 0.5rem;
+  line-height: 1.85;
+
+  span:last-child {
+    text-align: right;
+  }
+}
+
+.course-track {
+  background: var(--global-divider-color);
+
+  span {
+    display: block;
+    height: 0.48rem;
+    background: var(--global-theme-color);
+  }
+}
+
+.course-study {
+  max-width: 66rem;
+  margin: 0 auto 3rem;
+
+  header {
+    margin: 2rem 0;
+    border-bottom: 1px solid var(--global-divider-color);
+  }
+
+  h2 {
+    font-size: 1.4rem;
+    font-weight: 500;
+    margin: 1.75rem 0 0.6rem;
+  }
+
+  aside {
+    align-self: start;
+    font-size: 0.95rem;
+
+    p:last-child {
+      margin: 0;
+    }
+  }
+}
+
+.course-columns {
+  grid-template-columns: 3fr 2fr;
+  gap: 3rem;
+  line-height: 1.65;
+}
+
+@media (max-width: 991px) {
+  .course-grid,
+  .course-columns {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+  }
+}
+
+@media (max-width: 375px) {
+  .course-card,
+  .course-study aside {
+    padding: 1rem;
+  }
+
+  .course-measure {
+    font-size: 0.8rem;
+  }
+}
+
 // Publications
 
 .publications {

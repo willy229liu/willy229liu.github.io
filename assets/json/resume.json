@@ -57,7 +57,13 @@
       "studyType": "Master of Science",
       "startDate": "2026-09",
       "endDate": "2028-05",
-      "courses": ["Expected May 2028"]
+      "courseTerm": "Fall 2026",
+      "courses": [
+        "CS 740: Advanced Computer Networks",
+        "ECE/CS 752: Advanced Computer Architecture I",
+        "ECE/CS 759: High Performance Computing for Applications in Engineering",
+        "CS 900: Advanced Seminar in Computer Science"
+      ]
     },
     {
       "institution": "Nanjing University",
@@ -81,6 +87,30 @@
     }
   ],
   "projects": [
+    {
+      "name": "Fast Links, Slow Allreduce",
+      "url": "/projects/gloo-allreduce/",
+      "summary": "CS 740 · UW–Madison · Fall 2026",
+      "highlights": [
+        "Implemented a pipelined allreduce and a PyTorch DDP communication hook. On a 10 Gbps testbed, the hook cut median training step time by 25% on one connection."
+      ]
+    },
+    {
+      "name": "Revisiting B-Fetch",
+      "url": "/projects/b-fetch/",
+      "summary": "ECE/CS 752 · UW–Madison · Fall 2026",
+      "highlights": [
+        "Built sensitivity sweeps for confidence thresholds, table sizes, and memory bandwidth to test what limits branch-directed prefetching."
+      ]
+    },
+    {
+      "name": "Fog Lab",
+      "url": "/projects/fog-lab/",
+      "summary": "ECE/CS 759 · UW–Madison · Fall 2026",
+      "highlights": [
+        "Built the C++ reference renderer, interactive OpenGL viewer, and benchmarks for comparing serial CPU, OpenMP, and CUDA implementations of volumetric fog."
+      ]
+    },
     {
       "name": "ECG Modeling Research",
       "url": "https://www2.nsysu.edu.tw/MEMS/index.html",

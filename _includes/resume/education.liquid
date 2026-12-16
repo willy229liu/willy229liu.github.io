@@ -1,5 +1,6 @@
 <ul class="card-text font-weight-light list-group list-group-flush">
   {% assign education = data[1] | sort: 'startDate' | reverse %}
+  {% assign current_month = site.time | date: '%Y-%m' %}
   {% for content in education %}
     <li class="list-group-item">
       <div class="row">
@@ -39,11 +40,25 @@
             <a href="{{ content.url }}">{{ content.studyType }}</a>
           </h6>
           <h6 class="ml-1 ml-md-4" style="font-size: 0.95rem">{{ content.institution }}</h6>
-          <h6 class="ml-1 ml-md-4" style="font-size: 0.95rem; font-style: italic">{{ content.area }}</h6>
+          <h6 class="ml-1 ml-md-4" style="font-size: 0.95rem; font-style: italic">
+            {{ content.area }}
+            {% if content.endDate and content.endDate > current_month %}
+              · Expected {{ content.endDate | append: '-01' | date: '%B %Y' }}
+            {% endif %}
+          </h6>
+          {% if content.courseTerm %}
+            <p class="ml-1 ml-md-4 mb-1 font-weight-bold">{{ content.courseTerm }} coursework</p>
+          {% endif %}
           <ul class="items">
             {% for item in content.courses %}
+              {% assign course_code = item | split: ': ' | first %}
+              {% assign course_project = site.projects | where: 'course', course_code | first %}
               <li>
-                <span class="item">{{ item }}</span>
+                {% if course_project %}
+                  <a class="item" href="{{ course_project.url | relative_url }}">{{ item }}</a>
+                {% else %}
+                  <span class="item">{{ item }}</span>
+                {% endif %}
               </li>
             {% endfor %}
           </ul>

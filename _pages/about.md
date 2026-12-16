@@ -30,6 +30,8 @@ I am a systems and performance-focused software engineer specializing in **C++ a
 
 I am currently an **M.S. student in Computer Science at the University of Wisconsin-Madison**, expected to graduate in May 2028. I earned my B.E. in Software Engineering from Nanjing University.
 
+In my [graduate course projects](/projects/#course-projects), I studied how to keep a network link busy during distributed training, why better branch predictions don't always improve prefetching, and how to render volumetric fog in real time.
+
 ## Engineering focus
 
 - C++ and Unity runtime systems for Windows, Android, and iOS
