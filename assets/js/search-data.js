@@ -11,7 +11,7 @@ ninja.data = [{
     },
   },{id: "nav-portfolio",
           title: "Portfolio",
-          description: "A growing collection of your cool projects.",
+          description: "Selected work in systems performance, computer graphics, and game development.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/projects/";
@@ -43,6 +43,21 @@ ninja.data = [{
           description: "The Software Engineering and Computing III course project",
           section: "Projects",handler: () => {
               window.location.href = "/projects/4_irbl/";
+            },},{id: "projects-revisiting-b-fetch",
+          title: 'Revisiting B-Fetch',
+          description: "We tested three branch predictors on 105 traces. Better predictions barely improved CPU performance with B-Fetch.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/b-fetch/";
+            },},{id: "projects-fog-lab",
+          title: 'Fog Lab',
+          description: "I built an interactive fog renderer and measured the cost of moving a 3D density grid to the GPU every frame.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/fog-lab/";
+            },},{id: "projects-fast-links-slow-allreduce",
+          title: 'Fast Links, Slow Allreduce',
+          description: "I built a PyTorch communication hook that cut training step time by 25% on a 10 Gbps testbed.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/gloo-allreduce/";
             },},{
         id: 'social-cv',
         title: 'CV',
