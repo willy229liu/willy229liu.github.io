@@ -34,11 +34,10 @@ I am currently an **M.S. student in Computer Science at the University of Wiscon
 
 With Prof. Kevin Ponto, I developed [Monado-CAVE](/cv/#research), an extension to the Monado runtime that lets existing OpenXR applications run on a six-wall immersive display without code changes. I synchronized the six views so each wall uses the same head-tracking data for every frame.
 
-I also worked on three [graduate course projects](/projects/#course-projects):
-
-- [Fast Links, Slow Allreduce](/projects/gloo-allreduce/): My PyTorch communication hook cut median training step time by 25% in a single-connection test on a 10 Gbps link.
-- [Revisiting B-Fetch](/projects/b-fetch/): Our team found that 54% fewer branch prediction errors led to just 6% more useful prefetches.
-- [Fog Lab](/projects/fog-lab/): I built a C++ fog renderer and OpenGL viewer. Keeping the fog grid on the GPU cut median render time from 4.99 to 2.41 ms.
+- **CS 740**: Advanced Computer Networks — [Fast Links, Slow Allreduce](/projects/gloo-allreduce/)
+- **ECE/CS 752**: Advanced Computer Architecture I — [Revisiting B-Fetch](/projects/b-fetch/)
+- **ECE/CS 759**: High Performance Computing for Applications in Engineering — [Fog Lab](/projects/fog-lab/)
+- **CS 900**: Advanced Seminar in Computer Science
 
 ## Engineering focus
 
