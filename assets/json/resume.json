@@ -18,6 +18,44 @@
       }
     ]
   },
+  "education": [
+    {
+      "institution": "University of Wisconsin-Madison",
+      "location": "Madison, WI",
+      "url": "https://www.wisc.edu/",
+      "area": "Computer Science",
+      "studyType": "Master of Science",
+      "startDate": "2026-09",
+      "endDate": "2028-05",
+      "courseTerm": "Fall 2026",
+      "courses": [
+        "CS 740: Advanced Computer Networks",
+        "ECE/CS 752: Advanced Computer Architecture I",
+        "ECE/CS 759: High Performance Computing for Applications in Engineering",
+        "CS 900: Advanced Seminar in Computer Science"
+      ]
+    },
+    {
+      "institution": "Nanjing University",
+      "location": "Nanjing, China",
+      "url": "https://www.nju.edu.cn/en/",
+      "area": "Software Engineering - GPA: 4.16/5.0",
+      "studyType": "Bachelor of Engineering",
+      "startDate": "2018-09",
+      "endDate": "2022-06",
+      "courses": [
+        "Data Structures & Algorithms",
+        "Computer Architecture",
+        "Operating System",
+        "Machine Learning",
+        "Pattern Recognition",
+        "Software Engineering",
+        "Software System Design",
+        "HCI",
+        "C++ Programming Language"
+      ]
+    }
+  ],
   "work": [
     {
       "name": "Lilith Games - AFK Journey",
@@ -68,44 +106,6 @@
       "summary": "Modeled noisy single-lead ECG from hospital polysomnography studies to estimate AHI, an indicator of sleep apnea severity.",
       "highlights": [
         "Built a reproducible preprocessing and model-comparison pipeline evaluating ResNet-18, MultiRocket, TabPFN, XGBoost, and foundation models."
-      ]
-    }
-  ],
-  "education": [
-    {
-      "institution": "University of Wisconsin-Madison",
-      "location": "Madison, WI",
-      "url": "https://www.wisc.edu/",
-      "area": "Computer Science",
-      "studyType": "Master of Science",
-      "startDate": "2026-09",
-      "endDate": "2028-05",
-      "courseTerm": "Fall 2026",
-      "courses": [
-        "CS 740: Advanced Computer Networks",
-        "ECE/CS 752: Advanced Computer Architecture I",
-        "ECE/CS 759: High Performance Computing for Applications in Engineering",
-        "CS 900: Advanced Seminar in Computer Science"
-      ]
-    },
-    {
-      "institution": "Nanjing University",
-      "location": "Nanjing, China",
-      "url": "https://www.nju.edu.cn/en/",
-      "area": "Software Engineering - GPA: 4.16/5.0",
-      "studyType": "Bachelor of Engineering",
-      "startDate": "2018-09",
-      "endDate": "2022-06",
-      "courses": [
-        "Data Structures & Algorithms",
-        "Computer Architecture",
-        "Operating System",
-        "Machine Learning",
-        "Pattern Recognition",
-        "Software Engineering",
-        "Software System Design",
-        "HCI",
-        "C++ Programming Language"
       ]
     }
   ],
