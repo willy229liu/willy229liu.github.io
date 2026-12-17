@@ -623,6 +623,7 @@ jekyll_get_json:
 
 jsonresume:
   - basics
+  - research
   - work
   - education
   - publications
