@@ -18,29 +18,6 @@
       }
     ]
   },
-  "research": [
-    {
-      "name": "Monado-CAVE: An OpenXR Runtime for Six-Wall Immersive Displays",
-      "startDate": "2026-09",
-      "summary": "Independent research with Prof. Kevin Ponto · University of Wisconsin–Madison",
-      "highlights": [
-        "Extended Monado in C/C++ to run existing OpenXR applications on a six-wall CAVE without changing their source code. Used VRPN head tracking to compute a separate projection for each eye on each wall.",
-        "Shared GPU memory between the Vulkan compositor and OpenGL quad-buffer stereo output to avoid copying frames back to the CPU.",
-        "Coordinated one head node and six wall nodes so each application frame used the same head pose and controller input. In a seven-window Sponza test on one PC, strict synchronization reduced missed updates from 53–97 per wall to zero.",
-        "Ran seven instances of Unity’s XR Interaction Toolkit Examples in a local preview. Built a Godot test scene to isolate why objects disappeared near the edges of off-axis stereo views."
-      ]
-    },
-    {
-      "name": "ECG Modeling Research",
-      "url": "https://www2.nsysu.edu.tw/MEMS/index.html",
-      "startDate": "2025-05",
-      "endDate": "2025-08",
-      "summary": "Modeled noisy single-lead ECG from hospital polysomnography studies to estimate AHI, an indicator of sleep apnea severity.",
-      "highlights": [
-        "Built a reproducible preprocessing and model-comparison pipeline evaluating ResNet-18, MultiRocket, TabPFN, XGBoost, and foundation models."
-      ]
-    }
-  ],
   "work": [
     {
       "name": "Lilith Games - AFK Journey",
@@ -68,6 +45,29 @@
       "highlights": [
         "Built Infinite Map Zoom with responsive boundary drag and pinch, seamless 3D-to-2D transitions, and camera, map, and icon gesture logic without noticeable loading.",
         "Implemented rule-based 2D mini-map icon rendering and built map-copy, FlatBuffers export, and resource-management tools supporting designer and artist workflows."
+      ]
+    }
+  ],
+  "research": [
+    {
+      "name": "Monado-CAVE: An OpenXR Runtime for Six-Wall Immersive Displays",
+      "startDate": "2026-09",
+      "summary": "Independent research with Prof. Kevin Ponto · University of Wisconsin–Madison",
+      "highlights": [
+        "Extended Monado in C/C++ to run existing OpenXR applications on a six-wall CAVE without changing their source code. Used VRPN head tracking to compute a separate projection for each eye on each wall.",
+        "Shared GPU memory between the Vulkan compositor and OpenGL quad-buffer stereo output to avoid copying frames back to the CPU.",
+        "Coordinated one head node and six wall nodes so each application frame used the same head pose and controller input. In a seven-window Sponza test on one PC, strict synchronization reduced missed updates from 53–97 per wall to zero.",
+        "Ran seven instances of Unity’s XR Interaction Toolkit Examples in a local preview. Built a Godot test scene to isolate why objects disappeared near the edges of off-axis stereo views."
+      ]
+    },
+    {
+      "name": "ECG Modeling Research",
+      "url": "https://www2.nsysu.edu.tw/MEMS/index.html",
+      "startDate": "2025-05",
+      "endDate": "2025-08",
+      "summary": "Modeled noisy single-lead ECG from hospital polysomnography studies to estimate AHI, an indicator of sleep apnea severity.",
+      "highlights": [
+        "Built a reproducible preprocessing and model-comparison pipeline evaluating ResNet-18, MultiRocket, TabPFN, XGBoost, and foundation models."
       ]
     }
   ],
