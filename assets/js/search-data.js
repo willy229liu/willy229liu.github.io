@@ -18,7 +18,7 @@ ninja.data = [{
           },
         },{id: "nav-cv",
           title: "CV",
-          description: "C++ and Unity systems engineer researching OpenXR for six-wall CAVE displays at UW–Madison. Use the PDF icon to download my CV.",
+          description: "C++ and Unity systems engineer researching OpenXR for six-wall CAVE displays at UW–Madison.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/cv/";
