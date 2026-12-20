@@ -114,6 +114,13 @@
                     {% endif %}
                   </a>
                 </li>
+                {% if p.resume_pdf %}
+                  <li class="nav-item">
+                    <a class="nav-link" href="{{ p.resume_pdf | prepend: 'assets/pdf/' | relative_url }}" download aria-label="Download Resume (PDF)">
+                      Resume <i class="fa-solid fa-download fa-xs" aria-hidden="true"></i>
+                    </a>
+                  </li>
+                {% endif %}
               {% endif %}
             {% endif %}
           {% endfor %}

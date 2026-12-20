@@ -2,6 +2,44 @@
  * CV shared styles
  *****************************/
 
+.cv-documents {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+
+  a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-height: 44px;
+    padding: 0.5rem 0.875rem;
+    border: 1px solid var(--global-divider-color);
+    border-radius: 0.375rem;
+    color: var(--global-text-color);
+    font-weight: 500;
+
+    i {
+      color: var(--global-theme-color);
+    }
+
+    &:hover,
+    &:focus-visible {
+      border-color: var(--global-theme-color);
+      text-decoration: none;
+    }
+  }
+
+  @media (max-width: 575px) {
+    a {
+      width: 100%;
+    }
+
+    small {
+      margin-left: auto;
+    }
+  }
+}
+
 div.container-link-button {
   margin-right: 0.5rem;
 }
